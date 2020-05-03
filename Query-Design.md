@@ -34,8 +34,8 @@ Here are the scenarios (all diagrams generated using [excalidraw](https://excali
 
 ## Section 1: Point/Point Queries
 
-Query Type: Point
-Entry Type: Point
+**Query Type**: Point  
+**Entry Type**: Point
 
 ### Scenario 1
 
@@ -60,6 +60,9 @@ Entry Type: Point
 * Q intersects E: 
 
 ## Section 2: Point/Rect Queries
+
+**Query Type**: Point  
+**Entry Type**: Rectangle
 
 ### Scenario 1
 
@@ -96,6 +99,9 @@ Entry Type: Point
 
 ## Section 3: Point/Line Queries
 
+**Query Type**: Point  
+**Entry Type**: Degenerate Rectangle (i.e., Line Segment)
+
 ### Scenario 1
 
 ![point_drect_1](https://user-images.githubusercontent.com/766698/80926549-09ded300-8d66-11ea-8938-825044879dda.png)
@@ -131,6 +137,9 @@ Entry Type: Point
 
 ## Section 4: Rect/Point Queries
 
+**Query Type**: Rectangle  
+**Entry Type**: Point
+
 ### Scenario 1
 
 ![rect_point_1](https://user-images.githubusercontent.com/766698/80926609-44e10680-8d66-11ea-8dfd-0e1c8fcc0625.png)
@@ -165,6 +174,9 @@ Entry Type: Point
 * Q intersects E: 
 
 ## Section 5: Rect/Rect Queries
+
+**Query Type**: Rectangle  
+**Entry Type**: Rectangle
 
 ### Scenario 1
 
@@ -245,6 +257,9 @@ Entry Type: Point
 
 ## Section 6: Rect/Line Queries
 
+**Query Type**: Rectangle  
+**Entry Type**: Degenerate Rectangle (i.e., Line Segment)
+
 ### Scenario 1
 
 ![rect_drect_1](https://user-images.githubusercontent.com/766698/80926684-c3d63f00-8d66-11ea-8fae-1b3fec90cbda.png)
@@ -313,6 +328,9 @@ Entry Type: Point
 
 ## Section 7: Line/Point Queries
 
+**Query Type**: Degenerate Rectangle (i.e., Line Segment)  
+**Entry Type**: Point
+
 ### Scenario 1
 
 ![drect_point_1](https://user-images.githubusercontent.com/766698/80926734-0c8df800-8d67-11ea-9dd0-4f39b7112ead.png)
@@ -347,6 +365,9 @@ Entry Type: Point
 * Q intersects E: 
 
 ## Section 8: Line/Rect Queries
+
+**Query Type**: Degenerate Rectangle (i.e., Line Segment)  
+**Entry Type**: Rectangle
 
 ### Scenario 1
 
@@ -404,6 +425,9 @@ Entry Type: Point
 * Q intersects E: 
 
 ## Section 9: Line/Line Queries
+
+**Query Type**: Degenerate Rectangle (i.e., Line Segment)  
+**Entry Type**: Degenerate Rectangle (i.e., Line Segment)
 
 ### Scenario 1
 
