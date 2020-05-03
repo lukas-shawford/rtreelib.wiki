@@ -1,5 +1,3 @@
-## Overview
-
 This page will be used to flesh out the design for more flexible querying - see issue [#7](https://github.com/sergkr/rtreelib/issues/7).
 
 The design is still in progress - just putting this out here as a template to fill out later. There are a lot of combinations to consider, and the operations have not been completely defined yet. Some of these are also rather philosophical (does a rectangle "contain" itself?), and I'm not sure what the best answer is.
