@@ -1,3 +1,20 @@
+## Table of Contents
+
+* [Overview](#overview)
+* [Section 1: Point/Point Queries](#section-1-pointpoint-queries)
+* [Section 2: Point/Rect Queries](#section-2-pointrect-queries)
+* [Section 3: Point/Line Queries](#section-3-pointline-queries)
+* [Section 4: Rect/Point Queries](#section-4-rectpoint-queries)
+* [Section 5: Rect/Rect Queries](#section-5-rectrect-queries)
+* [Section 6: Rect/Line Queries](#section-6-rectline-queries)
+* [Section 7: Line/Point Queries](#section-7-linepoint-queries)
+* [Section 8: Line/Rect Queries](#section-8-linerect-queries)
+* [Section 9: Line/Line Queries](#section-9-lineline-queries)
+
+https://github.com/sergkr/rtreelib/wiki/Query-Design/_edit#section-2-pointrect-queries
+
+## Overview
+
 This page will be used to flesh out the design for more flexible querying - see issue [#7](https://github.com/sergkr/rtreelib/issues/7).
 
 The design is still in progress - just putting this out here as a template to fill out later. There are a lot of combinations to consider, and the operations have not been completely defined yet. Some of these are also rather philosophical (does a rectangle "contain" itself?), and I'm not sure what the best answer is.
